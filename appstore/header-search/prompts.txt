@@ -1,0 +1,6 @@
+[bg-wide.png] codex-image-gen --size wide
+Ultra-wide 21:9 cute cartoon outer space background: deep navy to violet starfield, a small blue cartoon planet with green continents on the far left, glowing icy blue comets and fiery orange meteors streaking near the far right, twinkling four-point sparkle stars, soft cyan nebula glow, the center wide area dark open space. Bright flat cartoon game art, no characters, no text, no letters, no logos, no UI.
+
+[bg-search.png] codex-image-gen --size auto
+Landscape 3:2 cute cartoon outer space background: deep navy to violet starfield, a small blue cartoon planet with green continents in a lower corner, icy blue comets and fiery orange meteors near the edges, twinkling four-point sparkle stars, soft cyan nebula glow, the center area dark open space. Bright flat cartoon game art, no characters, no text, no letters, no logos, no UI.
+
